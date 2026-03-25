@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+<h3>Register</h3>
+<input id="regEmail" placeholder="Email">
+<input id="regPassword" type="password" placeholder="Password">
+<input id="regPhone" placeholder="Phone">
+<button onclick="register()">Register</button>
+
+<hr>
+
+<h3>Login</h3>
+<button onclick="switchTab('email')">Email</button>
+<button onclick="switchTab('phone')">Phone</button>
+
+<div id="email">
+<input id="emailInput" placeholder="Email">
+<input id="passwordInput" type="password" placeholder="Password">
+<button onclick="loginEmail()">Login</button>
+</div>
+
+<div id="phone" style="display:none;">
+<input id="phoneInput" placeholder="Phone">
+<button onclick="sendOTP()">Send OTP</button>
+<input id="otpInput" placeholder="OTP">
+<button onclick="verifyOTP()">Verify</button>
+</div>
+
+<button onclick="biometricLogin()">Fingerprint</button>
+<button onclick="Dark/LightMode()">Toggle Mode</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
